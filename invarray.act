@@ -1,0 +1,9 @@
+import "inv.act";
+
+defproc invarray (bool in[8], out[8])
+{
+
+   inv x[8];
+
+   ( i : 8 : x[i].in = in[i]; x[i].out = out[i]; ) 
+}

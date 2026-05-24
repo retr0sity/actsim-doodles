@@ -1,0 +1,9 @@
+import "cells.act";
+
+defproc main()
+{
+    bool in, out;
+    inv inst;
+    inst.in = in;
+    inst.out = out;
+}

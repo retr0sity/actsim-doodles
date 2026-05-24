@@ -1,0 +1,31 @@
+echo "Testing nor2"
+
+set inst.in[0] 0
+set inst.in[1] 0
+cycle
+
+echo "TEST (0, 0)"
+set inst.in[0] 0
+set inst.in[1] 0
+cycle
+get inst.out
+
+echo "TEST (0, 1)"
+set inst.in[0] 0
+set inst.in[1] 1
+cycle
+get inst.out
+
+echo "TEST (1, 0)"
+set inst.in[0] 1
+set inst.in[1] 0
+cycle
+get inst.out
+
+echo "TEST (1, 1)"
+set inst.in[0] 1
+set inst.in[1] 1
+cycle
+get inst.out
+
+echo "Done."

@@ -1,0 +1,10 @@
+import "cells.act";
+
+defproc main()
+{
+    bool in[2], out;
+    c_elem2 inst;
+    inst.in[0] = in[0];
+    inst.in[1] = in[1];
+    inst.out = out;
+}

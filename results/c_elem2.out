@@ -1,0 +1,11 @@
+Testing c_elem2
+TEST (0, 0)
+inst.out: 0
+TEST (0, 1)
+inst.out: 0
+TEST (1, 0)
+[                  10] <inst>  WARNING: unstable transition on `out'   [by -cmd-]
+inst.out: X
+TEST (1, 1)
+inst.out: 1
+Done.

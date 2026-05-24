@@ -1,0 +1,6 @@
+Testing inv
+TEST (0,)
+inst.out: 1
+TEST (1,)
+inst.out: 0
+Done.

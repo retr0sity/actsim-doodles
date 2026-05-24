@@ -1,0 +1,11 @@
+Testing nor2
+[                   0] <inst>  WARNING: weak-interference on `out'   [by -cmd-]
+TEST (0, 0)
+inst.out: 1
+TEST (0, 1)
+inst.out: 0
+TEST (1, 0)
+inst.out: 0
+TEST (1, 1)
+inst.out: 0
+Done.

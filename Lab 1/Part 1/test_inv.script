@@ -1,0 +1,16 @@
+echo "Testing inv"
+
+set inst.in 0
+cycle
+
+echo "TEST (0,)"
+set inst.in 0
+cycle
+get inst.out
+
+echo "TEST (1,)"
+set inst.in 1
+cycle
+get inst.out
+
+echo "Done."

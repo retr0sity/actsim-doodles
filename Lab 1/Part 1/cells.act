@@ -1,0 +1,35 @@
+defproc nand2 (bool? in[2];bool! out)
+{
+    prs
+    {
+        in[0] & in[1] -> out-
+        ~in[0] | ~in[1] -> out+
+    }
+}
+
+defproc nor2 (bool? in[2];bool! out)
+{
+    prs
+    {
+        ~in[0] & ~in[1] -> out+
+        in[0] | in[1] -> out-
+    }
+}
+
+defproc inv (bool? in; bool! out)
+{
+   prs 
+   {
+     in -> out-
+    ~in -> out+
+   }
+}
+
+defproc c_elem (bool ?in[2]; bool! out)
+{
+    prs 
+    {
+        in[0] & in[1] -> out+
+        ~in[0] & ~in[1] -> out-
+    }
+}

@@ -1,0 +1,8 @@
+//basic inverter
+defproc inv (bool? in; bool! out)
+{
+   prs {
+     in -> out-
+   ~in -> out+
+   }
+}
